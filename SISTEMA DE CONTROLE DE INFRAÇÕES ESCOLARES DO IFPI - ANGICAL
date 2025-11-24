@@ -1,0 +1,52 @@
+#  SISTEMA DE CONTROLE DE INFRAÇÕES ESCOLARES DO IFPI - ANGICAL
+
+# Documento de Visão – SIS-CIE
+
+## 1. Escopo do Projeto
+O projeto consiste no desenvolvimento de um software simples e completo para **controle de infrações escolares** dos alunos do IFPI – Angical.
+
+## 2. Problema
+|   | Descrição |
+|---|-----------|
+| **O problema é** | A baixa adesão ao sistema atual, que é lento e pouco intuitivo. |
+| **O que afeta** | Professores, coordenação e direção. |
+| **O impacto é** | Retrabalho, desperdício de investimento e impunidade. |
+| **A solução seria** | Criar um sistema rápido, intuitivo, com feedback automático e relatórios claros. |
+
+## 3. Partes Interessadas
+- Professores
+- Coordenação
+- Direção
+- Secretaria
+- TI
+
+## 4. Visão Geral do Produto
+### 4.1 Perspectiva
+Ferramenta de gestão de convivência escolar, priorizando mobilidade e transparência.
+
+### 4.2 Resumo dos Recursos
+- Registro rápido
+- Notificações de status
+- Comunicação com responsáveis
+- Dashboards e relatórios
+- Alertas de reincidência
+- Login integrado
+- Modo offline
+
+## 5. Funcionalidades
+- **RF01 – Registro Rápido**
+- **RF02 – Notificações de Status**
+- **RF03 – Comunicação com Responsáveis**
+- **RF04 – Dashboards e Relatórios**
+- **RF05 – Alertas de Reincidência**
+- **RF06 – Login Integrado**
+- **RF07 – Modo Offline**
+
+
+## 6. Restrições
+### 6.1 Design
+Interface minimalista, feedback visual, acessibilidade.
+### 6.2 Segurança
+SSO, criptografia, auditoria.
+### 6.3 Metodologia
+Scrum/Kanban, testes de usabilidade, compatibilidade com dados legados.
